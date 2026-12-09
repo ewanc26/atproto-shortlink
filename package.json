@@ -17,12 +17,12 @@
 		"test": "vitest run"
 	},
 	"dependencies": {
-		"@atproto/lex": "^0.6.2",
-		"@atproto/lex-password-session": "^0.3.6",
+		"@atproto/lex": "^0.8.0",
+		"@atproto/lex-password-session": "^0.3.9",
 		"@bsky/sdk": "1.5.3",
-		"@lucide/svelte": "^1.74.0",
+		"@lucide/svelte": "^1.86.0",
 		"qrcode": "^1.5.4",
-		"tldts": "^7.5.4"
+		"tldts": "^7.6.4"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-auto": "^9.0.0",
