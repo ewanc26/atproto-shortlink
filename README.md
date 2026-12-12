@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="Link Shortener for AT Protocol" width="160">
+</p>
+
 # Link Shortener for AT Protocol
 
 Server-side link shortener powered by your Linkat board. No database — links are fetched from AT Protocol.
