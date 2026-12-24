@@ -27,7 +27,6 @@ export function generateShortLinks(linkatData: LinkData): ShortLink[] {
 			continue;
 		}
 
-		// Generate encoded shortcode from URL
 		let shortcode = encodeUrl(card.url);
 
 		// Ensure uniqueness (very unlikely to collide, but just in case)
