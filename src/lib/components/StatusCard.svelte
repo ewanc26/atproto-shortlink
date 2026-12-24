@@ -26,7 +26,6 @@
 		}
 	};
 
-	// Use $derived to make this reactive
 	const config = $derived(styles[type]);
 	const Icon = $derived(config.icon);
 </script>

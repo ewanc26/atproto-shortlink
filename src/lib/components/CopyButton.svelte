@@ -20,10 +20,8 @@
 			await navigator.clipboard.writeText(text);
 			copied = true;
 
-			// Clear existing timeout
 			if (timeout) clearTimeout(timeout);
 
-			// Reset after 2 seconds
 			timeout = setTimeout(() => {
 				copied = false;
 			}, 2000);
