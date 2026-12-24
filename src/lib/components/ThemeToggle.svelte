@@ -10,7 +10,6 @@
 	let mounted = $state(false);
 
 	onMount(() => {
-		// Check initial theme
 		isDark = document.documentElement.classList.contains('dark');
 		mounted = true;
 	});
