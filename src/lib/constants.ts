@@ -2,8 +2,6 @@
  * Application-wide constants and configuration
  */
 
-// ── Cache Configuration ───────────────────────────────────
-
 export const CACHE = {
 	/** Default TTL for cached data (5 minutes) */
 	DEFAULT_TTL: 300000,
@@ -11,8 +9,6 @@ export const CACHE = {
 	/** Cache key prefix for Linkat data */
 	LINKAT_PREFIX: 'linkat:'
 } as const;
-
-// ── Shortcode Configuration ───────────────────────────────
 
 export const SHORTCODE = {
 	/** Default length for generated shortcodes */
@@ -24,8 +20,6 @@ export const SHORTCODE = {
 	/** character set */
 	CHARS: 'abcABCdefDEFghiHIJjklLMNmnOPQopqRSTrstUVWuvwXYZxyz0123456789'
 } as const;
-
-// ── Input Limits ──────────────────────────────────────────
 
 export const LIMITS = {
 	/** Maximum accepted length of a redirect target URL */
@@ -44,8 +38,6 @@ export const LIMITS = {
 	MAX_CARDS: 500
 } as const;
 
-// ── AT Protocol Configuration ─────────────────────────────
-
 export const ATPROTO = {
 	/** Slingshot identity resolver endpoint */
 	SLINGSHOT_ENDPOINT: 'https://slingshot.microcosm.blue',
@@ -62,8 +54,6 @@ export const ATPROTO = {
 	/** Timeout for identity/profile lookups, in milliseconds */
 	REQUEST_TIMEOUT_MS: 8000
 } as const;
-
-// ── HTTP Status Configuration ─────────────────────────────
 
 export const HTTP = {
 	/** Status code for permanent redirect */

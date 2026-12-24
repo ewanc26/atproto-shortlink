@@ -19,7 +19,6 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-// ANSI color codes
 const colors = {
 	reset: '\x1b[0m',
 	red: '\x1b[31m',
@@ -82,7 +81,6 @@ async function resolvePDS(did) {
 async function testConfiguration() {
 	log('\n🔧 AT Protocol Link Shortener - Configuration Test\n', 'cyan');
 
-	// Check for .env file
 	const envPath = path.join(__dirname, '..', '.env');
 	if (!fs.existsSync(envPath)) {
 		error('.env file not found');
@@ -93,7 +91,6 @@ async function testConfiguration() {
 	}
 	success('.env file exists');
 
-	// Read .env file
 	const envContent = fs.readFileSync(envPath, 'utf-8');
 	const didMatch = envContent.match(/ATPROTO_DID=(.+)/);
 
@@ -108,7 +105,6 @@ async function testConfiguration() {
 	const did = didMatch[1].trim();
 	success(`ATPROTO_DID configured: ${did}`);
 
-	// Validate DID format
 	if (!did.startsWith('did:plc:') && !did.startsWith('did:web:')) {
 		error('Invalid DID format');
 		warning('DID should start with "did:plc:" or "did:web:"');
@@ -116,13 +112,11 @@ async function testConfiguration() {
 	}
 	success('DID format is valid');
 
-	// Test PDS resolution
 	info('\nResolving PDS endpoint...');
 	try {
 		const pdsUrl = await resolvePDS(did);
 		success(`PDS endpoint: ${pdsUrl}`);
 
-		// Test connection to PDS
 		info('\nTesting connection to PDS...');
 		const agent = new Client(pdsUrl);
 
@@ -146,7 +140,6 @@ async function testConfiguration() {
 			}
 		}
 
-		// Test Linkat data fetch
 		info('\nChecking for Linkat board...');
 		try {
 			const response = await agent.call(com.atproto.repo.getRecord, {

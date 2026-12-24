@@ -13,7 +13,6 @@ import { resolveHandle } from '$lib/services/atproto';
 import type { ShortLink } from '$lib/services/types';
 
 export const load: PageServerLoad = async ({ fetch }) => {
-	// Check if DID is configured
 	if (!ATPROTO_DID || ATPROTO_DID === '') {
 		console.error('[Homepage] ATPROTO_DID not configured');
 		return {
@@ -26,7 +25,6 @@ export const load: PageServerLoad = async ({ fetch }) => {
 	}
 
 	try {
-		// Resolve handle from DID
 		let handle: string | null = null;
 		try {
 			handle = await resolveHandle(ATPROTO_DID, fetch);

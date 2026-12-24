@@ -1,4 +1,4 @@
-# ── PNPM workspace config ────────────────────────────────────────
+# PNPM workspace config
 # pnpm 11 refuses to complete `pnpm install` (and therefore `pnpm check`
 # / `pnpm build`, which re-verify the dependency state) until every
 # postinstall script is explicitly allowed or denied.

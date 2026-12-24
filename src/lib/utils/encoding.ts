@@ -12,8 +12,6 @@ import { parse, getDomain } from 'tldts';
 const BASE_CHARS = SHORTCODE.CHARS;
 const BASE = BASE_CHARS.length;
 
-// ── FNV-1a Hashing ───────────────────────────────────────
-
 function hashString(text: string): bigint {
 	let hash = 1469598103934665603n;
 	for (let i = 0; i < text.length; i++) {
@@ -21,8 +19,6 @@ function hashString(text: string): bigint {
 	}
 	return hash < 0n ? -hash : hash;
 }
-
-// ── Base-N Encoding ───────────────────────────────────────
 
 function toBase(num: bigint, length: number, seed = ''): string {
 	let encoded = '';
@@ -41,8 +37,6 @@ function toBase(num: bigint, length: number, seed = ''): string {
 	}
 	return encoded;
 }
-
-// ── URL Normalisation ─────────────────────────────────────
 
 function normaliseUrl(url: string): string {
 	try {
@@ -72,8 +66,6 @@ function getBaseDomain(url: string): string {
 		return '';
 	}
 }
-
-// ── URL Encoding ──────────────────────────────────────────
 
 export function encodeUrl(url: string, length: number = SHORTCODE.DEFAULT_LENGTH): string {
 	if (!Number.isInteger(length) || length < 3) length = SHORTCODE.DEFAULT_LENGTH;
@@ -143,8 +135,6 @@ export function encodeUrl(url: string, length: number = SHORTCODE.DEFAULT_LENGTH
 
 	return out;
 }
-
-// ── Validation & Metadata ────────────────────────────────
 
 export function isValidShortcode(code: string): boolean {
 	return /^[0-9a-zA-Z]+$/.test(code);
