@@ -18,7 +18,7 @@
 	},
 	"dependencies": {
 		"@atproto/lex": "^0.8.5",
-		"@bsky/sdk": "1.6.0",
+		"@bsky/sdk": "2.0.1",
 		"@lucide/svelte": "^1.96.0",
 		"qrcode": "^1.5.4",
 		"tldts": "^7.6.10"
