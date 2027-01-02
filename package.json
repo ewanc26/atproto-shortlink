@@ -25,7 +25,7 @@
 		"tldts": "^7.6.10"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-auto": "^9.0.0",
+		"@sveltejs/adapter-auto": "^10.0.0",
 		"@sveltejs/kit": "^3.5.3",
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@tailwindcss/vite": "^4.3.5",
