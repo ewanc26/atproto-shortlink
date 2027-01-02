@@ -12,8 +12,8 @@ importers:
         specifier: ^0.8.5
         version: 0.8.5
       '@bsky/sdk':
-        specifier: 1.6.0
-        version: 1.6.0(@atproto/lex@0.8.5)
+        specifier: 2.0.1
+        version: 2.0.1(@atproto/lex@0.8.5)
       '@lucide/svelte':
         specifier: ^1.96.0
         version: 1.96.0(svelte@5.63.0)
@@ -169,10 +169,6 @@ packages:
     resolution: {integrity: sha512-YuV6lG5IMDTxN1R2BhFlqRQY+k6Z2z21jr1CiZsMfT9+H7Rp2NdOfL+0I34exytwD+LQX+HIeZ9CHNzFycUr4w==}
     engines: {node: '>=22'}
 
-  '@atproto/syntax@0.7.9':
-    resolution: {integrity: sha512-jC4JsFc2MdDS69+AuLdJo2dyI1K4UJiCn5ys77Ml8jxG6YdvcIO86jJW4gmNNALP9+VROBGE5MtbyJlUNm/LHQ==}
-    engines: {node: '>=22'}
-
   '@atproto/syntax@0.8.0':
     resolution: {integrity: sha512-CSpz8dMBY3dRiIPHtsrT6252dfn4AAHFynqhQqQoqKwht++ZD7PbGgrwfbxB5TgkkfeTz0IEOLmNh/gEgkSWDA==}
     engines: {node: '>=22'}
@@ -181,11 +177,11 @@ packages:
     resolution: {integrity: sha512-ObWzQyY9gKGL7hbVbl1fuhOMRvqxpQ+OyVe0oYUcUjMUtBpQ+sDObQtvak5mURxpvd3mY75aq79D5o1xMUq/eA==}
     engines: {node: '>=22'}
 
-  '@bsky/sdk@1.6.0':
-    resolution: {integrity: sha512-FSPVWPTUiuB3MpWyGCP1ucuh/jk5QYxF+qWz7rSY4ewmpDobcRNxbaBaeT6vT3brm6i5BX8fLIubTAD++YaoSg==}
+  '@bsky/sdk@2.0.1':
+    resolution: {integrity: sha512-7HcOYB6Pk/EmmcyiDwhVOTd6pw2N9Sb7f24OH0f12wkfz6yXSez4nxJjUJmYAHMoW8cXk5dqoY4+D8xLTjPomA==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
-      '@atproto/lex': ^0.3.0
+      '@atproto/lex': ^0.8.0
 
   '@esbuild/aix-ppc64@0.28.1':
     resolution: {integrity: sha512-Svl7tq8k/08+p6CXPpRjQ1fKX+1odH/BQbb48fV6fj3CWHhsoIOoY87w1oHXm0qEpkIK3ZfVgp0hed3XBXzXMQ==}
@@ -1494,11 +1490,6 @@ snapshots:
       '@atproto/syntax': 0.8.0
       zod: 3.25.76
 
-  '@atproto/syntax@0.7.9':
-    dependencies:
-      iso-datestring-validator: 2.2.2
-      tslib: 2.9.1
-
   '@atproto/syntax@0.8.0':
     dependencies:
       iso-datestring-validator: 2.2.2
@@ -1511,11 +1502,11 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@bsky/sdk@1.6.0(@atproto/lex@0.8.5)':
+  '@bsky/sdk@2.0.1(@atproto/lex@0.8.5)':
     dependencies:
       '@atproto-labs/handle-resolver': 0.4.12
       '@atproto/lex': 0.8.5
-      '@atproto/syntax': 0.7.9
+      '@atproto/syntax': 0.8.0
       tlds: 1.261.0
 
   '@esbuild/aix-ppc64@0.28.1':
