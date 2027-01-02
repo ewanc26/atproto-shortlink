@@ -18,7 +18,6 @@
 	},
 	"dependencies": {
 		"@atproto/lex": "^0.8.5",
-		"@atproto/lex-password-session": "^0.4.2",
 		"@bsky/sdk": "1.6.0",
 		"@lucide/svelte": "^1.96.0",
 		"qrcode": "^1.5.4",

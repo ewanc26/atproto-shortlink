@@ -11,9 +11,6 @@ importers:
       '@atproto/lex':
         specifier: ^0.8.5
         version: 0.8.5
-      '@atproto/lex-password-session':
-        specifier: ^0.4.2
-        version: 0.4.2
       '@bsky/sdk':
         specifier: 1.6.0
         version: 1.6.0(@atproto/lex@0.8.5)
@@ -149,10 +146,6 @@ packages:
 
   '@atproto/lex-json@0.2.1':
     resolution: {integrity: sha512-6xM2Acdh0jzTwf/dd9dL1wDxd1lbkO62Kxl578nOgEzrku3G/6+QKV+gN6mkCYearvEDZbibVVcDnHIsCMBN8Q==}
-    engines: {node: '>=22'}
-
-  '@atproto/lex-password-session@0.4.2':
-    resolution: {integrity: sha512-EakRdHGA16z3QOuxC/uaH8N34kUq1z/cklNkrXGpECD2pAf8LaQW13xWOvi1/dY1mKuQKt4mzdMd2+YAe7yAwg==}
     engines: {node: '>=22'}
 
   '@atproto/lex-resolver@0.5.0':
@@ -1439,15 +1432,6 @@ snapshots:
     dependencies:
       '@atproto/lex-data': 0.1.13
       tslib: 2.9.1
-
-  '@atproto/lex-password-session@0.4.2':
-    dependencies:
-      '@atproto/lex-rpc': 0.3.6
-      '@atproto/lex-schema': 0.4.3
-      tslib: 2.9.1
-    transitivePeerDependencies:
-      - bufferutil
-      - utf-8-validate
 
   '@atproto/lex-resolver@0.5.0':
     dependencies:
